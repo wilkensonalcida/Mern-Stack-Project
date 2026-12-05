@@ -27,4 +27,4 @@ const playerSchema = new mongoose.Schema(
   }
 );
 
-module.exports = mongoose.model('Player', parentlayerSchema);
+module.exports = mongoose.model('Player', playerSchema);
