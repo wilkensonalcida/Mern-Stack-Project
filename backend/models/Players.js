@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 
 const gameResultsSchema = new mongoose.Schema(
-  {
+  {  //Moved over so access is easier
     players: [{
       name: {
         type: String,
