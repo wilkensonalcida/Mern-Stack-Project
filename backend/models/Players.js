@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-const playerSchema = new mongoose.Schema(
+const playersSchema = new mongoose.Schema(
   {  //Moved over so access is easier
     name: {
       type: String,
@@ -23,8 +23,23 @@ const playerSchema = new mongoose.Schema(
     healClicks: {
       type: Number,
       default: 0,
+    },
+    gameId: {
+      type: String,
+      required: [true, 'gameId is required'],
+      trim: true
+    },
+    userId: {
+      type: String,
+      required: [true, 'userId is required'],
+      trim: true
     }
+  },
+  {
+    collection: 'players',
+    timestamps: false,
+    versionKey: false
   }
 );
 
-module.exports = mongoose.model('Player', playerSchema);
+module.exports = mongoose.model('Players', playersSchema);

@@ -1,0 +1,27 @@
+const express = require('express');
+const gameResults = require('../controllers/gameResultsController');
+const validateObjectId = require('../middleware/validateObjectId');
+const { requireAuth } = require('../middleware/auth');
+
+const router = express.Router();
+
+// Runs before any route below that contains :id
+router.param('id', validateObjectId);
+
+// Every game recap route needs a logged-in user
+router.use(requireAuth);
+
+// GET    /api/gameResults/:id - Fetch one game recap
+// DELETE /api/gameResults/:id - Delete a game recap
+router
+  .route('/:id')
+  .get(gameResults.getGameResult)
+  .delete(gameResults.deleteGameResult);
+
+// PATCH  /api/gameResults/player/:id - Update a player's name on a game recap
+router
+  .route('/player/:id')
+  .patch(gameResults.updatePlayerName)
+
+
+module.exports = router;
