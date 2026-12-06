@@ -17,8 +17,8 @@ router.post('/', users.createUser);
 router.get('/:userId', requireAuth, requireSelf, users.getUser);
 
 
-// GET /api/users/:userId/gameResults - Register a new user (open to everyone)
-// POST /api/users/:userId/gameResults - Register a new user (open to everyone)
+// GET /api/users/:userId/gameResults - Gets a list of all the user's game recaps
+// POST /api/users/:userId/gameResults - Create a new game recaps for the user
 router
   .route('/:userId/gameResults')
   .all(requireAuth, requireSelf)
