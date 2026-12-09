@@ -116,6 +116,7 @@ export default function DashboardPage({ user, onLogout }: DashboardPageProps) {
         </div>
       </section>
 
+      {/* 
       <section className="card" aria-labelledby="results-heading">
         <div className="card-body p-4">
           <h2 className="card-title" id="results-heading">Past game results</h2>
@@ -178,6 +179,7 @@ export default function DashboardPage({ user, onLogout }: DashboardPageProps) {
           )}
         </div>
       </section>
+      */}
     </PageLayout>
   )
 }
