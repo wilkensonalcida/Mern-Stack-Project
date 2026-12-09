@@ -5,7 +5,7 @@
 // so a bigger team taps no harder than a smaller one.
 const BASE = Object.freeze({ attack: 2, block: 1, heal: 1 });
 const MOVES = Object.freeze(['attack', 'block', 'heal']);
-const KNIGHT_HP = 100;
+const KNIGHT_HP = 1000;
 const round1 = value => Math.round((value + Number.EPSILON) * 10) / 10;
 
 function createKnight() {

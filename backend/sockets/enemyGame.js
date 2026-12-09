@@ -1,6 +1,6 @@
 const ENEMIES = [
-  { name: 'Goblin', hp: 100, damage: 10 },
-  { name: 'Skeleton', hp: 150, damage: 15 },
+  { name: 'Goblin', hp: 100, damage: 50 },
+  { name: 'Skeleton', hp: 150, damage: 75 },
 ];
 const MAX_TAPS_PER_MOVE = 250;
 const TEAMS = ['red', 'blue'];
